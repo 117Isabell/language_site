@@ -62,6 +62,14 @@ export function Header() {
             </li>
             <li>
               <Link
+                href="/lessons"
+                className="hover:text-yellow-300 transition-colors"
+              >
+                Lessons
+              </Link>
+            </li>
+            <li>
+              <Link
                 href="/contact"
                 className="hover:text-yellow-300 transition-colors"
               >

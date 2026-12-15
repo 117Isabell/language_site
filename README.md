@@ -50,3 +50,16 @@ To run this project locally, follow these steps:
 ## Deployment
 
 The website is deployed and can be accessed at: [https://languagelearningwithisabell.vercel.app/](https://languagelearningwithisabell.vercel.app/)
+
+## Lesson pages
+
+`/lessons/<course>/<lesson>` pages are made from data, not code. The batch flow in
+[automate-yt-video](https://github.com/117Isabell/automate-yt-video) commits one file per lesson to
+`content/lessons/<course>/<lesson>.json` (title, date, YouTube id, word list) and the slide pictures and deck to
+`public/lesson-files/<course>/<lesson>/`. Vercel rebuilds on that push, and the lesson, its course page and `/lessons`
+appear. To take a lesson down, delete those two paths.
+
+## Secrets
+
+The contact form reads `EMAIL_HOST`, `EMAIL_PORT`, `EMAIL_USER`, `EMAIL_PASS`, `EMAIL_FROM` and `EMAIL_TO`. Set them in
+Vercel (**Settings → Environment Variables**) and, for local runs, in a `.env` file that is never committed.

@@ -1,0 +1,163 @@
+{
+  "id": "2026-12-14_141208",
+  "course": "chinese-for-doctors",
+  "lesson": "nervous-system",
+  "title": "医学词汇：神经系统 | 신경계 의학 어휘 24선",
+  "date": "2026-12-14",
+  "youtubeId": "BmD4zSBNBig",
+  "slides": [
+    "/lesson-files/chinese-for-doctors/nervous-system/01.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/02.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/03.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/04.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/05.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/06.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/07.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/08.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/09.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/10.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/11.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/12.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/13.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/14.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/15.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/16.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/17.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/18.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/19.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/20.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/21.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/22.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/23.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/24.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/25.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/26.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/27.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/28.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/29.jpg",
+    "/lesson-files/chinese-for-doctors/nervous-system/30.jpg"
+  ],
+  "deck": "/lesson-files/chinese-for-doctors/nervous-system/deck.pptx",
+  "words": [
+    {
+      "char": "脊髓",
+      "pinyin": "jǐ suǐ",
+      "ko": "척수"
+    },
+    {
+      "char": "前角",
+      "pinyin": "qián jiǎo",
+      "ko": "전각 (앞뿔)"
+    },
+    {
+      "char": "后角",
+      "pinyin": "hòu jiǎo",
+      "ko": "후각 (뒤뿔)"
+    },
+    {
+      "char": "马尾",
+      "pinyin": "mǎ wěi",
+      "ko": "마미 (말총)"
+    },
+    {
+      "char": "脑",
+      "pinyin": "nǎo",
+      "ko": "뇌"
+    },
+    {
+      "char": "脑皮质",
+      "pinyin": "nǎo pí zhì",
+      "ko": "대뇌피질 (뇌겉질)"
+    },
+    {
+      "char": "脑髓质",
+      "pinyin": "nǎo suǐ zhì",
+      "ko": "대뇌수질 (뇌속질)"
+    },
+    {
+      "char": "脑干",
+      "pinyin": "nǎo gàn",
+      "ko": "뇌간 (뇌줄기)"
+    },
+    {
+      "char": "延髓",
+      "pinyin": "yán suǐ",
+      "ko": "연수 (숨뇌)"
+    },
+    {
+      "char": "脑桥",
+      "pinyin": "nǎo qiáo",
+      "ko": "뇌교 (다리뇌)"
+    },
+    {
+      "char": "锥体束",
+      "pinyin": "zhuī tǐ shù",
+      "ko": "추체로"
+    },
+    {
+      "char": "小脑",
+      "pinyin": "xiǎo nǎo",
+      "ko": "소뇌"
+    },
+    {
+      "char": "丘脑",
+      "pinyin": "qiū nǎo",
+      "ko": "시상"
+    },
+    {
+      "char": "端脑",
+      "pinyin": "duān nǎo",
+      "ko": "종뇌 (끝뇌)"
+    },
+    {
+      "char": "基底节",
+      "pinyin": "jī dǐ jié",
+      "ko": "기저핵 (기저절)"
+    },
+    {
+      "char": "内囊",
+      "pinyin": "nèi náng",
+      "ko": "내포 (속섬유막)"
+    },
+    {
+      "char": "侧脑室",
+      "pinyin": "cè nǎo shì",
+      "ko": "측뇌실"
+    },
+    {
+      "char": "第三脑室",
+      "pinyin": "dì sān nǎo shì",
+      "ko": "제3뇌실"
+    },
+    {
+      "char": "第四脑室",
+      "pinyin": "dì sì nǎo shì",
+      "ko": "제4뇌실"
+    },
+    {
+      "char": "脑脊液",
+      "pinyin": "nǎo jǐ yè",
+      "ko": "뇌척수액"
+    },
+    {
+      "char": "蛛网膜",
+      "pinyin": "zhū wǎng mó",
+      "ko": "지주막 (거미막)"
+    },
+    {
+      "char": "蛛网膜下腔",
+      "pinyin": "zhū wǎng mó xià qiāng",
+      "ko": "지주막하강 (거미막밑공간)"
+    },
+    {
+      "char": "腰蛛网膜下腔穿刺（腰穿）",
+      "pinyin": "yāo zhū wǎng mó xià qiāng chuān cì (yāo chuān)",
+      "ko": "요추 지주막하강 천자 (요추천자)"
+    },
+    {
+      "char": "脑梗死",
+      "pinyin": "nǎo gěng sǐ",
+      "ko": "뇌경색"
+    }
+  ]
+}

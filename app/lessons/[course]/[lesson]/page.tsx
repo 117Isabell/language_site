@@ -29,8 +29,7 @@ export default function LessonPage({ params }: { params: Params }) {
       <Link href={`/lessons/${params.course}`} className="text-sm text-blue-600 hover:text-blue-800">
         ← {courseTitle(params.course)}
       </Link>
-      <h1 className="text-3xl font-bold mt-2 text-blue-800">{lesson.title}</h1>
-      {lesson.date && <p className="text-sm text-gray-500 mb-6">{lesson.date}</p>}
+      <h1 className="text-3xl font-bold mt-2 mb-6 text-blue-800">{lesson.title}</h1>
 
       <section className="mb-10">
         <h2 className="text-xl font-semibold mb-3 text-blue-800">Slides</h2>

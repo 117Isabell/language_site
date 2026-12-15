@@ -33,7 +33,6 @@ export default function CoursePage({ params }: { params: { course: string } }) {
               )}
               <div className="p-4">
                 <h2 className="font-semibold text-blue-800">{l.title}</h2>
-                {l.date && <p className="text-sm text-gray-500">{l.date}</p>}
               </div>
             </Card>
           </Link>

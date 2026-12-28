@@ -1,0 +1,103 @@
+{
+  "id": "2026-12-28_084041",
+  "course": "general",
+  "lesson": "2026-12-28-084041",
+  "title": "神经系统医学中文 | 신경계 의학 중국어",
+  "date": "2026-12-28",
+  "youtubeId": "6UYIbc2rYF8",
+  "slides": [
+    "/lesson-files/general/2026-12-28-084041/01.jpg",
+    "/lesson-files/general/2026-12-28-084041/02.jpg",
+    "/lesson-files/general/2026-12-28-084041/03.jpg",
+    "/lesson-files/general/2026-12-28-084041/04.jpg",
+    "/lesson-files/general/2026-12-28-084041/05.jpg",
+    "/lesson-files/general/2026-12-28-084041/06.jpg",
+    "/lesson-files/general/2026-12-28-084041/07.jpg",
+    "/lesson-files/general/2026-12-28-084041/08.jpg",
+    "/lesson-files/general/2026-12-28-084041/09.jpg",
+    "/lesson-files/general/2026-12-28-084041/10.jpg",
+    "/lesson-files/general/2026-12-28-084041/11.jpg",
+    "/lesson-files/general/2026-12-28-084041/12.jpg",
+    "/lesson-files/general/2026-12-28-084041/13.jpg",
+    "/lesson-files/general/2026-12-28-084041/14.jpg",
+    "/lesson-files/general/2026-12-28-084041/15.jpg",
+    "/lesson-files/general/2026-12-28-084041/16.jpg",
+    "/lesson-files/general/2026-12-28-084041/17.jpg",
+    "/lesson-files/general/2026-12-28-084041/18.jpg",
+    "/lesson-files/general/2026-12-28-084041/19.jpg",
+    "/lesson-files/general/2026-12-28-084041/20.jpg"
+  ],
+  "deck": "/lesson-files/general/2026-12-28-084041/deck.pptx",
+  "words": [
+    {
+      "char": "神经系统",
+      "pinyin": "shén jīng xì tǒng",
+      "ko": "신경계"
+    },
+    {
+      "char": "脑",
+      "pinyin": "nǎo",
+      "ko": "뇌"
+    },
+    {
+      "char": "脊髓",
+      "pinyin": "jǐ suǐ",
+      "ko": "척수"
+    },
+    {
+      "char": "中枢神经系统",
+      "pinyin": "zhōng shū shén jīng xì tǒng",
+      "ko": "중추신경계"
+    },
+    {
+      "char": "周围神经系统",
+      "pinyin": "zhōu wéi shén jīng xì tǒng",
+      "ko": "말초신경계"
+    },
+    {
+      "char": "灰质",
+      "pinyin": "huī zhì",
+      "ko": "회백질"
+    },
+    {
+      "char": "皮质",
+      "pinyin": "pí zhì",
+      "ko": "피질"
+    },
+    {
+      "char": "白质",
+      "pinyin": "bái zhì",
+      "ko": "백질"
+    },
+    {
+      "char": "髓质",
+      "pinyin": "suǐ zhì",
+      "ko": "수질"
+    },
+    {
+      "char": "神经元",
+      "pinyin": "shén jīng yuán",
+      "ko": "신경원 (뉴런)"
+    },
+    {
+      "char": "胞体",
+      "pinyin": "bāo tǐ",
+      "ko": "세포체"
+    },
+    {
+      "char": "树突",
+      "pinyin": "shù tū",
+      "ko": "수상돌기"
+    },
+    {
+      "char": "轴突",
+      "pinyin": "zhóu tū",
+      "ko": "축삭"
+    },
+    {
+      "char": "神经纤维",
+      "pinyin": "shén jīng xiān wéi",
+      "ko": "신경섬유"
+    }
+  ]
+}

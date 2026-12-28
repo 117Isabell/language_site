@@ -1,0 +1,145 @@
+{
+  "id": "2026-12-28_084134",
+  "course": "general",
+  "lesson": "2026-12-28-084134",
+  "title": "泌尿系统医学词汇 21个 | 비뇨기계 의학 용어 21개",
+  "date": "2026-12-28",
+  "youtubeId": "opIQFp_QEG8",
+  "slides": [
+    "/lesson-files/general/2026-12-28-084134/01.jpg",
+    "/lesson-files/general/2026-12-28-084134/02.jpg",
+    "/lesson-files/general/2026-12-28-084134/03.jpg",
+    "/lesson-files/general/2026-12-28-084134/04.jpg",
+    "/lesson-files/general/2026-12-28-084134/05.jpg",
+    "/lesson-files/general/2026-12-28-084134/06.jpg",
+    "/lesson-files/general/2026-12-28-084134/07.jpg",
+    "/lesson-files/general/2026-12-28-084134/08.jpg",
+    "/lesson-files/general/2026-12-28-084134/09.jpg",
+    "/lesson-files/general/2026-12-28-084134/10.jpg",
+    "/lesson-files/general/2026-12-28-084134/11.jpg",
+    "/lesson-files/general/2026-12-28-084134/12.jpg",
+    "/lesson-files/general/2026-12-28-084134/13.jpg",
+    "/lesson-files/general/2026-12-28-084134/14.jpg",
+    "/lesson-files/general/2026-12-28-084134/15.jpg",
+    "/lesson-files/general/2026-12-28-084134/16.jpg",
+    "/lesson-files/general/2026-12-28-084134/17.jpg",
+    "/lesson-files/general/2026-12-28-084134/18.jpg",
+    "/lesson-files/general/2026-12-28-084134/19.jpg",
+    "/lesson-files/general/2026-12-28-084134/20.jpg",
+    "/lesson-files/general/2026-12-28-084134/21.jpg",
+    "/lesson-files/general/2026-12-28-084134/22.jpg",
+    "/lesson-files/general/2026-12-28-084134/23.jpg",
+    "/lesson-files/general/2026-12-28-084134/24.jpg",
+    "/lesson-files/general/2026-12-28-084134/25.jpg",
+    "/lesson-files/general/2026-12-28-084134/26.jpg",
+    "/lesson-files/general/2026-12-28-084134/27.jpg"
+  ],
+  "deck": "/lesson-files/general/2026-12-28-084134/deck.pptx",
+  "words": [
+    {
+      "char": "泌尿系统",
+      "pinyin": "mì niào xì tǒng",
+      "ko": "비뇨기계"
+    },
+    {
+      "char": "肾",
+      "pinyin": "shèn",
+      "ko": "콩팥 신"
+    },
+    {
+      "char": "肾区",
+      "pinyin": "shèn qū",
+      "ko": "신장 부위"
+    },
+    {
+      "char": "肾皮质",
+      "pinyin": "shèn pí zhì",
+      "ko": "신질 피질"
+    },
+    {
+      "char": "肾髓质",
+      "pinyin": "shèn suǐ zhì",
+      "ko": "신질 수질"
+    },
+    {
+      "char": "肾盂",
+      "pinyin": "shèn yú",
+      "ko": "신우 (콩팥깔때기)"
+    },
+    {
+      "char": "肾锥体",
+      "pinyin": "shèn zhuī tǐ",
+      "ko": "신추체"
+    },
+    {
+      "char": "肾乳头",
+      "pinyin": "shèn rǔ tóu",
+      "ko": "신유두"
+    },
+    {
+      "char": "肾小盏",
+      "pinyin": "shèn xiǎo zhǎn",
+      "ko": "신소잔 (소신배)"
+    },
+    {
+      "char": "肾柱",
+      "pinyin": "shèn zhù",
+      "ko": "신주"
+    },
+    {
+      "char": "肾大盏",
+      "pinyin": "shèn dà zhǎn",
+      "ko": "신대잔 (대신배)"
+    },
+    {
+      "char": "肾门",
+      "pinyin": "shèn mén",
+      "ko": "신문"
+    },
+    {
+      "char": "输尿管",
+      "pinyin": "shū niào guǎn",
+      "ko": "수뇨관 (요관)"
+    },
+    {
+      "char": "输尿管口",
+      "pinyin": "shū niào guǎnkǒu",
+      "ko": "수뇨관구 (요관구)"
+    },
+    {
+      "char": "膀胱",
+      "pinyin": "páng guāng",
+      "ko": "방광"
+    },
+    {
+      "char": "膀胱襞",
+      "pinyin": "páng guāng bì",
+      "ko": "방광 주름"
+    },
+    {
+      "char": "膀胱三角",
+      "pinyin": "páng guāng sān jiǎo",
+      "ko": "방광삼각"
+    },
+    {
+      "char": "膀胱括约肌",
+      "pinyin": "páng guāng kuò yuē jī",
+      "ko": "방광괄약근"
+    },
+    {
+      "char": "尿道",
+      "pinyin": "niào dào",
+      "ko": "요도"
+    },
+    {
+      "char": "尿道内口",
+      "pinyin": "niào dào nèi kǒu",
+      "ko": "내요도구"
+    },
+    {
+      "char": "肾盂肾炎",
+      "pinyin": "shèn yú shèn yán",
+      "ko": "신우신염"
+    }
+  ]
+}

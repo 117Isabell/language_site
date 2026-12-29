@@ -59,6 +59,9 @@ The website is deployed and can be accessed at: [https://languagelearningwithisa
 `public/lesson-files/<course>/<lesson>/`. Vercel rebuilds on that push, and the lesson, its course page and `/lessons`
 appear. To take a lesson down, delete those two paths.
 
+To move a lesson to another course, move those two paths, change the course in the JSON (`course`, `slides`, `deck`), and
+add the lesson to `movedLessons` in `next.config.mjs` so its old link still works.
+
 ## Secrets
 
 The contact form reads `EMAIL_HOST`, `EMAIL_PORT`, `EMAIL_USER`, `EMAIL_PASS`, `EMAIL_FROM` and `EMAIL_TO`. Set them in

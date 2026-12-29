@@ -1,0 +1,139 @@
+{
+  "id": "2026-12-29_103530",
+  "course": "general",
+  "lesson": "2026-12-29-103530",
+  "title": "医疗诊疗常用词汇 20个 | 의료 진료 필수 어휘 20개",
+  "date": "2026-12-29",
+  "youtubeId": "AhIcdY82mOE",
+  "slides": [
+    "/lesson-files/general/2026-12-29-103530/01.jpg",
+    "/lesson-files/general/2026-12-29-103530/02.jpg",
+    "/lesson-files/general/2026-12-29-103530/03.jpg",
+    "/lesson-files/general/2026-12-29-103530/04.jpg",
+    "/lesson-files/general/2026-12-29-103530/05.jpg",
+    "/lesson-files/general/2026-12-29-103530/06.jpg",
+    "/lesson-files/general/2026-12-29-103530/07.jpg",
+    "/lesson-files/general/2026-12-29-103530/08.jpg",
+    "/lesson-files/general/2026-12-29-103530/09.jpg",
+    "/lesson-files/general/2026-12-29-103530/10.jpg",
+    "/lesson-files/general/2026-12-29-103530/11.jpg",
+    "/lesson-files/general/2026-12-29-103530/12.jpg",
+    "/lesson-files/general/2026-12-29-103530/13.jpg",
+    "/lesson-files/general/2026-12-29-103530/14.jpg",
+    "/lesson-files/general/2026-12-29-103530/15.jpg",
+    "/lesson-files/general/2026-12-29-103530/16.jpg",
+    "/lesson-files/general/2026-12-29-103530/17.jpg",
+    "/lesson-files/general/2026-12-29-103530/18.jpg",
+    "/lesson-files/general/2026-12-29-103530/19.jpg",
+    "/lesson-files/general/2026-12-29-103530/20.jpg",
+    "/lesson-files/general/2026-12-29-103530/21.jpg",
+    "/lesson-files/general/2026-12-29-103530/22.jpg",
+    "/lesson-files/general/2026-12-29-103530/23.jpg",
+    "/lesson-files/general/2026-12-29-103530/24.jpg",
+    "/lesson-files/general/2026-12-29-103530/25.jpg",
+    "/lesson-files/general/2026-12-29-103530/26.jpg"
+  ],
+  "deck": "/lesson-files/general/2026-12-29-103530/deck.pptx",
+  "words": [
+    {
+      "char": "负责",
+      "pinyin": "fù zé",
+      "ko": "책임을 지다, 담당하다"
+    },
+    {
+      "char": "病历",
+      "pinyin": "bìng lì",
+      "ko": "진료 기록, 병력"
+    },
+    {
+      "char": "呼吸",
+      "pinyin": "hū xī",
+      "ko": "호흡, 숨을 쉬다"
+    },
+    {
+      "char": "厉害",
+      "pinyin": "lì hai",
+      "ko": "(증상이) 심하다"
+    },
+    {
+      "char": "胸口",
+      "pinyin": "xiōng kǒu",
+      "ko": "가슴, 胸部"
+    },
+    {
+      "char": "痰",
+      "pinyin": "tán",
+      "ko": "가래"
+    },
+    {
+      "char": "干咳",
+      "pinyin": "gān ké",
+      "ko": "마른기침"
+    },
+    {
+      "char": "诊断",
+      "pinyin": "zhěn duàn",
+      "ko": "진단, 진단하다"
+    },
+    {
+      "char": "肺炎",
+      "pinyin": "fèi yán",
+      "ko": "폐렴"
+    },
+    {
+      "char": "肺",
+      "pinyin": "fèi",
+      "ko": "폐, 허파"
+    },
+    {
+      "char": "湿啰音",
+      "pinyin": "shī luó yīn",
+      "ko": "습라음, 습성 수포음"
+    },
+    {
+      "char": "量",
+      "pinyin": "liáng",
+      "ko": "(체온 등을) 재다, 측정하다"
+    },
+    {
+      "char": "体温",
+      "pinyin": "tǐ wēn",
+      "ko": "체온"
+    },
+    {
+      "char": "继续",
+      "pinyin": "jì xù",
+      "ko": "계속하다, 이어지다"
+    },
+    {
+      "char": "拍",
+      "pinyin": "pāi",
+      "ko": "(사진/엑스레이를) 찍다"
+    },
+    {
+      "char": "X光片",
+      "pinyin": "X-guāng piàn",
+      "ko": "X선 사진, 엑스레이 필름"
+    },
+    {
+      "char": "片状",
+      "pinyin": "piàn zhuàng",
+      "ko": "조각 모양, 패치 형태"
+    },
+    {
+      "char": "模糊",
+      "pinyin": "mó hu",
+      "ko": "흐릿하다, 불분명하다"
+    },
+    {
+      "char": "阴影",
+      "pinyin": "yīn yǐng",
+      "ko": "음영, 그림자"
+    },
+    {
+      "char": "症状",
+      "pinyin": "zhèng zhuàng",
+      "ko": "증상"
+    }
+  ]
+}
